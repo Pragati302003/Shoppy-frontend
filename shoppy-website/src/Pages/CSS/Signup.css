@@ -1,0 +1,166 @@
+
+/* ===== SIGNUP PAGE ===== */
+
+.signup-page {
+  min-height: 100vh;
+  width: 100%;
+  background-color: #EFF6FF;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+
+
+/* ===== SIGNUP CONTAINER ===== */
+
+.signup-container {
+  width: 100%;
+  max-width: 450px;
+
+  background-color: #FFFFFF;
+  padding: 40px;
+
+  border-radius: 15px;
+  box-shadow: 0 10px 35px rgba(20, 33, 61, 0.10);
+
+  box-sizing: border-box;
+}
+
+
+/* ===== HEADING ===== */
+
+.signup-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.signup-heading h1 {
+  color: #14213D;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.signup-heading p {
+  color: #6B7280;
+  font-size: 14px;
+}
+
+
+/* ===== INPUTS ===== */
+
+.signup-input-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.signup-input-group label {
+  color: #14213D;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.signup-input-group input {
+  width: 100%;
+  padding: 13px 14px;
+
+  border: 1px solid #D1D5DB;
+  border-radius: 7px;
+
+  outline: none;
+  font-size: 14px;
+
+  box-sizing: border-box;
+  transition: 0.3s ease;
+}
+
+.signup-input-group input:focus {
+  border-color: #2563EB;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.10);
+}
+
+.signup-input-group input::placeholder {
+  color: #9CA3AF;
+}
+
+
+/* ===== SUBMIT BUTTON ===== */
+
+.signup-submit-btn {
+  width: 100%;
+  padding: 14px;
+
+  border: none;
+  border-radius: 7px;
+
+  background-color: #2563EB;
+  color: #FFFFFF;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.signup-submit-btn:hover {
+  background-color: #14213D;
+  transform: translateY(-2px);
+}
+
+
+/* ===== LOGIN TEXT ===== */
+
+.signup-login-text {
+  text-align: center;
+  font-size: 14px;
+  color: #6B7280;
+  margin-top: 25px;
+}
+
+.signup-login-text a {
+  color: #2563EB;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.signup-login-text a:hover {
+  text-decoration: underline;
+}
+
+
+/* ===== TABLET ===== */
+
+@media (max-width: 768px) {
+  .signup-container {
+    max-width: 430px;
+    padding: 35px;
+  }
+}
+
+
+/* ===== MOBILE ===== */
+
+@media (max-width: 480px) {
+  .signup-page {
+    padding: 20px 15px;
+  }
+
+  .signup-container {
+    padding: 25px 20px;
+    border-radius: 12px;
+  }
+
+  .signup-heading h1 {
+    font-size: 26px;
+  }
+
+  .signup-input-group input {
+    padding: 12px;
+  }
+}

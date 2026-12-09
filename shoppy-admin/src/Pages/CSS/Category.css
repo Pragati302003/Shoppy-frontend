@@ -1,0 +1,248 @@
+
+.categories-page {
+  width: 100%;
+  padding: 25px;
+  box-sizing: border-box;
+  background: #f8f9fc;
+  min-height: 100vh;
+}
+
+.categories-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  padding: 20px 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.categories-header h2 {
+  font-size: 23px;
+  color: #222;
+  margin: 0;
+}
+
+.add-category-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 11px 20px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.add-category-btn:hover,
+.save-category-btn:hover {
+  background: #1d4ed8;
+}
+
+/* Modal */
+
+.category-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.category-modal {
+  background: white;
+  width: 400px;
+  max-width: calc(100% - 40px);
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.15);
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.modal-header h3 {
+  margin: 0;
+  font-size: 20px;
+  color: #222;
+}
+
+.modal-close {
+  background: none;
+  border: none;
+  font-size: 27px;
+  cursor: pointer;
+  color: #666;
+}
+
+.category-modal form label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 9px;
+  color: #333;
+}
+
+.category-modal form input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  outline: none;
+  box-sizing: border-box;
+  font-size: 14px;
+}
+
+.category-modal form input:focus {
+  border-color: #2563eb;
+}
+
+.modal-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.cancel-btn,
+.save-category-btn {
+  padding: 10px 17px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.cancel-btn {
+  background: #eee;
+  color: #333;
+}
+
+.save-category-btn {
+  background: #2563eb;
+  color: white;
+}
+
+
+/* Category Table */
+
+.categories-page {
+    width: 100%;
+    padding: 25px;
+}
+
+.categories-page table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+.categories-page table th {
+    background: #f3f6fb;
+    background-color: #2A6AED;
+    color: #333;
+    color:white;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 16px 15px;
+    text-align: left;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.categories-page table td {
+    padding: 12px 15px;
+    font-size: 14px;
+    color: #555;
+    border-bottom: 1px solid #eeeeee;
+    text-align: left;
+}
+
+.categories-page table tbody tr {
+    transition: 0.3s;
+}
+
+.categories-page table tbody tr:hover {
+    background: #f8faff;
+}
+
+.categories-page table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Category Image */
+
+.categories-page table td img {
+    width: 65px;
+    height: 65px;
+    object-fit:100% 100%;
+    border-radius: 8px;
+    border: 1px solid #eeeeee;
+}
+
+/* Action Buttons */
+
+.categories-page table td button {
+    padding: 7px 14px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 13px;
+    margin-right: 7px;
+    transition: 0.3s;
+}
+
+.categories-page table td button:first-child {
+    background: #e8f0ff;
+    color: #2563eb;
+}
+
+.categories-page table td button:first-child:hover {
+    background: #2563eb;
+    color: white;
+}
+
+.categories-page table td button:last-child {
+    background: #feecec;
+    color: #dc2626;
+}
+
+.categories-page table td button:last-child:hover {
+    background: #dc2626;
+    color: white;
+}
+
+.categories-page table th,
+.categories-page table td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+/* Responsive Table */
+
+@media (max-width: 650px) {
+    .categories-page {
+        padding: 12px;
+        overflow-x: auto;
+    }
+
+    .categories-page table {
+        min-width: 600px;
+    }
+
+    .categories-page table th,
+    .categories-page table td {
+        padding: 10px;
+        font-size: 12px;
+    }
+}
+

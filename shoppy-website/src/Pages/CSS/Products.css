@@ -1,0 +1,279 @@
+
+.products-page {
+    min-height: 80vh;
+    padding: 50px 7%;
+    background: #f5f7fb;
+}
+
+/* Heading */
+
+.products-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.products-heading h1 {
+    font-size: 35px;
+    color: #14213D;
+    margin-bottom: 10px;
+}
+
+.products-heading p {
+    color: #777;
+    font-size: 16px;
+}
+
+/* Products Container */
+
+.products-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+/* Product Card */
+
+.product-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.13);
+}
+
+/* Product Image */
+
+.product-image {
+    width: 100%;
+    height: 220px;
+    background: #f1f1f1;
+    overflow: hidden;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 12px;
+    transition: 0.3s;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.05);
+}
+
+/* Product Details */
+
+.product-info {
+    padding: 18px;
+}
+
+.product-info h3 {
+    color: #14213D;
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.product-description {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.5;
+    height: 42px;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+.product-price {
+    color: #14213D;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+/* Buy Button */
+
+.buy-btn {
+    width: 100%;
+    padding: 12px;
+    background: #14213D;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.buy-btn:hover {
+    background: #fca311;
+    color: #14213D;
+}
+
+.no-products {
+    text-align: center;
+    grid-column: 1 / -1;
+    color: #777;
+    font-size: 18px;
+}
+
+/* Responsive */
+
+@media (max-width: 1000px) {
+    .products-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    .products-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .products-container {
+        grid-template-columns: 1fr;
+    }
+
+    .products-page {
+        padding: 30px 5%;
+    }
+
+    .products-heading h1 {
+        font-size: 28px;
+    }
+}
+
+/* Modal Background */
+
+.order-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    padding: 15px;
+}
+
+/* Modal Box */
+
+.order-modal {
+    position: relative;
+    background: white;
+    width: 100%;
+    max-width: 450px;
+    padding: 30px;
+    border-radius: 12px;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.order-modal h2 {
+    text-align: center;
+    color: #14213D;
+    margin-bottom: 8px;
+}
+
+.modal-subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+/* Close Button */
+
+.modal-close {
+    position: absolute;
+    right: 15px;
+    top: 10px;
+    background: none;
+    border: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: #14213D;
+}
+
+/* Product Details */
+
+.modal-product-info {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    background: #f3f5f9;
+    padding: 14px;
+    border-radius: 7px;
+    margin-bottom: 20px;
+    color: #14213D;
+}
+
+.modal-product-info h3 {
+    font-size: 15px;
+}
+
+/* Form */
+
+.order-modal form input,
+.order-modal form textarea {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 14px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    outline: none;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+.order-modal form input:focus,
+.order-modal form textarea:focus {
+    border-color: #14213D;
+}
+
+.order-modal form textarea {
+    height: 90px;
+    resize: vertical;
+}
+
+/* Total */
+
+.modal-total {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 0;
+    color: #14213D;
+    font-size: 17px;
+}
+
+/* Place Order */
+
+.place-order-btn {
+    width: 100%;
+    padding: 13px;
+    background: #14213D;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.place-order-btn:hover {
+    background: #fca311;
+    color: #14213D;
+}
+
+@media(max-width: 480px) {
+    .order-modal {
+        padding: 25px 18px;
+    }
+}
